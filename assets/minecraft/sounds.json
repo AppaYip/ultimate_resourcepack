@@ -630,5 +630,19 @@
   },
   "flowery_jarona2": {
     "sounds": ["custom/skins/flowery/flowery_jarona2"]
+  },
+
+  "killstreak_1": {
+    "sounds": ["custom/killstreaks/killstreak_1"]
+  },
+  "killstreak_2": {
+    "sounds": ["custom/killstreaks/killstreak_2"]
+  },
+  "killstreak_3": {
+    "sounds": ["custom/killstreaks/killstreak_3"]
+  },
+  "killstreak_4": {
+    "sounds": ["custom/killstreaks/killstreak_4"]
   }
+
 }
